@@ -11,11 +11,6 @@ Before installing SharePos, ensure your server meets these requirements:
 - **Java Version:** 17 or higher
 - **Permissions Plugin:** Optional (LuckPerms, PermissionsEx, etc.)
 
-## 📥 Download
-
-### Option 1: GitHub Releases (Recommended)
-1. Visit the [Releases page](https://github.com/SHTUKAOF/SharePos/releases)
-2. Download the latest `SharePos-x.x.jar` file
 
 ### Option 2: Modrinth
 1. Visit our [Modrinth page](https://modrinth.com/plugin/sharepos)
